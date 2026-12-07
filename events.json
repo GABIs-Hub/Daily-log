@@ -62,7 +62,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "537a7b587e24fe38a69232e7c203f714b5eb5008",
+          "sha": "88c908ff26b752e605c770d78a772c0fe251a1aa",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
@@ -109,7 +109,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "537a7b587e24fe38a69232e7c203f714b5eb5008",
+          "sha": "88c908ff26b752e605c770d78a772c0fe251a1aa",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
@@ -155,7 +155,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "537a7b587e24fe38a69232e7c203f714b5eb5008",
+          "sha": "88c908ff26b752e605c770d78a772c0fe251a1aa",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
@@ -266,7 +266,7 @@
       "ref": "fix/dashboard-staleness",
       "ref_type": "branch",
       "full_ref": "refs/heads/fix/dashboard-staleness",
-      "master_branch": "updates",
+      "master_branch": "fix/dashboard-staleness",
       "description": "BizLedger is a mobile-first business operating system for small businesses (campus vendors, cafeterias, retail shops, salons, etc.)",
       "pusher_type": "user"
     },
