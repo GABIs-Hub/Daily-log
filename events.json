@@ -88,7 +88,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "4f5395e0a464f657c20da789d87b515dcf04412c",
+          "sha": "53b6cfff20c73f9457d73b33006b05184bd31415",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
@@ -135,7 +135,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "4f5395e0a464f657c20da789d87b515dcf04412c",
+          "sha": "53b6cfff20c73f9457d73b33006b05184bd31415",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
@@ -181,7 +181,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "4f5395e0a464f657c20da789d87b515dcf04412c",
+          "sha": "53b6cfff20c73f9457d73b33006b05184bd31415",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
