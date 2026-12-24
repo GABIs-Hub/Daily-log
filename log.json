@@ -1,5 +1,97 @@
 [
   {
+    "id": "24780489203",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 152714814,
+      "login": "GABIs-Hub",
+      "display_login": "GABIs-Hub",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/GABIs-Hub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/152714814?"
+    },
+    "repo": {
+      "id": 1216474557,
+      "name": "GABIs-Hub/Daily-log",
+      "url": "https://api.github.com/repos/GABIs-Hub/Daily-log"
+    },
+    "payload": {
+      "action": "merged",
+      "number": 2,
+      "pull_request": {
+        "url": "https://api.github.com/repos/GABIs-Hub/Daily-log/pulls/2",
+        "id": 6034435042,
+        "number": 2,
+        "head": {
+          "ref": "fix/workflow-auth",
+          "sha": "c1b6258d67d918f15f22eb34e975f6dd71b9729b",
+          "repo": {
+            "id": 1216474557,
+            "url": "https://api.github.com/repos/GABIs-Hub/Daily-log",
+            "name": "Daily-log"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "d4d0ef5bad3c1de3f4aab1dee49f0afa98d14d44",
+          "repo": {
+            "id": 1216474557,
+            "url": "https://api.github.com/repos/GABIs-Hub/Daily-log",
+            "name": "Daily-log"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-24T20:36:39Z"
+  },
+  {
+    "id": "24776252874",
+    "type": "PullRequestEvent",
+    "actor": {
+      "id": 152714814,
+      "login": "GABIs-Hub",
+      "display_login": "GABIs-Hub",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/GABIs-Hub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/152714814?"
+    },
+    "repo": {
+      "id": 1216474557,
+      "name": "GABIs-Hub/Daily-log",
+      "url": "https://api.github.com/repos/GABIs-Hub/Daily-log"
+    },
+    "payload": {
+      "action": "opened",
+      "number": 2,
+      "pull_request": {
+        "url": "https://api.github.com/repos/GABIs-Hub/Daily-log/pulls/2",
+        "id": 6034435042,
+        "number": 2,
+        "head": {
+          "ref": "fix/workflow-auth",
+          "sha": "c1b6258d67d918f15f22eb34e975f6dd71b9729b",
+          "repo": {
+            "id": 1216474557,
+            "url": "https://api.github.com/repos/GABIs-Hub/Daily-log",
+            "name": "Daily-log"
+          }
+        },
+        "base": {
+          "ref": "main",
+          "sha": "d4d0ef5bad3c1de3f4aab1dee49f0afa98d14d44",
+          "repo": {
+            "id": 1216474557,
+            "url": "https://api.github.com/repos/GABIs-Hub/Daily-log",
+            "name": "Daily-log"
+          }
+        }
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-24T19:48:41Z"
+  },
+  {
     "id": "29771784370",
     "type": "PushEvent",
     "actor": {
@@ -140,7 +232,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "5801696850ba8986d0bae0e28f414c742a3855d0",
+          "sha": "20c3493e763ea8837a6f34114c93f3a028b0551d",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
@@ -187,7 +279,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "5801696850ba8986d0bae0e28f414c742a3855d0",
+          "sha": "20c3493e763ea8837a6f34114c93f3a028b0551d",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
@@ -233,7 +325,7 @@
         "number": 2,
         "head": {
           "ref": "fix/dashboard-staleness",
-          "sha": "5801696850ba8986d0bae0e28f414c742a3855d0",
+          "sha": "20c3493e763ea8837a6f34114c93f3a028b0551d",
           "repo": {
             "id": 1135741325,
             "url": "https://api.github.com/repos/GABIs-Hub/BizLedger",
