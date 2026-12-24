@@ -20,8 +20,12 @@ jobs:
         run: sudo apt-get install -y jq
 
       - name: Fetch GitHub events
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          curl -s https://api.github.com/users/GABIs-Hub/events > events.json
+          curl -fsS -H "Authorization: Bearer $GH_TOKEN" \
+            https://api.github.com/users/GABIs-Hub/events > events.json
+          jq -e 'type == "array"' events.json > /dev/null
 
       # 🔹 Save raw log
       - name: Save log.json
