@@ -1,47 +1,48 @@
-name: Daily Developer Log
+name: Daily log
 
 on:
   schedule:
-    # Run every day at 9 AM UTC
-    - cron: '0 9 * * *'
+    # GitHub can start scheduled runs hours late or skip them, so there are
+    # three chances a day. Once the day is logged, later runs change nothing.
+    - cron: '17 1,7,13 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: daily-log
+
 jobs:
   update-log:
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 5
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          cache: 'npm'
+          node-version: 22
 
-      - name: Install dependencies
-        run: npm ci
+      - name: Run tests
+        run: npm test
 
-      - name: Generate README with activity summary
+      - name: Update log
+        run: npm run update
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: GABIs-Hub
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: npm run generate
 
-      - name: Commit and push changes
+      - name: Commit and push
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          
-          if git diff --quiet README.md; then
-            echo "No changes to commit"
-          else
-            git add README.md
-            git commit -m "chore: update daily developer log"
-            git push
+          # GitHub credits a commit by its author email. A bot email here
+          # would keep these commits off the contribution graph.
+          git config user.name "$GITHUB_REPOSITORY_OWNER"
+          git config user.email "${GITHUB_REPOSITORY_OWNER_ID}+${GITHUB_REPOSITORY_OWNER}@users.noreply.github.com"
+          git add README.md data/log.json
+          if git diff --cached --quiet; then
+            echo "Today is already logged."
+            exit 0
           fi
+          git commit -m "chore(log): automated entry for $(date -u -d yesterday +%F)"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
