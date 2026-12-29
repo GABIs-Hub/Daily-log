@@ -1,21 +1,14 @@
 {
   "name": "daily-log",
-  "version": "1.0.0",
-  "description": "Automated GitHub activity log generator with AI summaries",
+  "version": "2.0.0",
+  "private": true,
+  "description": "One automated entry a day, built from GitHub activity",
   "type": "module",
   "scripts": {
-    "generate": "node scripts/generate.js",
-    "dev": "node scripts/generate.js"
-  },
-  "dependencies": {
-    "ai": "^7.0.34",
-    "@ai-sdk/openai": "^4.0.17",
-    "octokit": "^5.0.5"
-  },
-  "devDependencies": {
-    "@types/node": "^20.0.0"
+    "update": "node scripts/update-log.js",
+    "test": "node --test"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20"
   }
 }

@@ -1,21 +1,11 @@
-# Daily Developer Log
+# Daily log
 
-> Automatically updated with GitHub activity and AI-powered summaries
+A GitHub Action writes one entry here every day, including days when I don't push any code. Each entry covers the day before: commits to my public repositories, plus a count of contributions to private ones. The log's own commits are left out.
 
-## This Week's Summary
+| Day (UTC) | Work |
+| :--- | :--- |
 
-Weekly activity summary.
 
----
+This table shows the last 30 days. The full history is in [data/log.json](data/log.json).
 
-## Daily Activity
-
-### Thursday, December 24, 2026
-
-**Commits:** 1 | **Repositories:** 1
-
-Made 1 commits across 1 repository.
-
----
-
-*Last updated: 2026-12-28 at 07:44:51 PM*
+For projects, see [my profile](https://github.com/GABIs-Hub).
